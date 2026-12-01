@@ -10,7 +10,7 @@
   <div class="site-header"><a href="../">&larr; Football Reminder</a></div>
   <main>
     <h1>プライバシーポリシー</h1>
-    <p class="meta">制定日: 2026年7月11日 / 最終更新日: 2026年11月29日（English version follows the Japanese version.）</p>
+    <p class="meta">制定日: 2026年7月11日 / 最終更新日: 2026年12月1日（English version follows the Japanese version.）</p>
 
     <p>
       モバイルアプリケーション「Football Reminder」（iOS 版および Android 版。以下「本アプリ」）の運営者（以下「運営者」）は、
@@ -54,6 +54,10 @@
         <td>Pro プランの案内画面（課金画面）を表示した日時と、表示のきっかけになった操作（例: 2 つ目のチームの登録）、画面での操作（購入ボタンを押した・購入した・購入を取り消した・購入を復元した・閉じた）と選んだプラン。<strong>課金画面の利用状況の分析（どの操作から何人に表示され、そのうち何人が購入に進んだかなどの集計）</strong>によるサービス改善に使用します。</td>
       </tr>
       <tr>
+        <td>チーム選択の画面での操作の記録</td>
+        <td>初回起動時やアプリ内のボタンから表示するチーム選択の画面（オンボーディング）を表示した日時と、表示のきっかけ（自動で表示した・ボタンから開いた）、画面での出来事（チームの一覧を読み込めたか・リーグを開いた・チームを選んだ・決定した・閉じた）、決定の後の通知の許可の結果、ご利用の OS とアプリのバージョン。<strong>チーム選択の画面の利用状況の分析（何人に表示され、そのうち何人がチームの登録まで進んだかなどの集計）と不具合の調査</strong>によるサービス改善に使用します。</td>
+      </tr>
+      <tr>
         <td>クラッシュ・診断情報</td>
         <td>アプリのクラッシュログ、端末機種、OS バージョン、アプリバージョン、匿名ユーザー ID。個別の不具合の調査に使用するほか、<strong>発生状況の分析（端末・OS・アプリバージョン別の発生傾向などの集計）</strong>による品質・安定性の改善に使用します。</td>
       </tr>
@@ -74,6 +78,7 @@
       <li>継続利用状況の分析によるサービス改善</li>
       <li>通知の利用状況の分析によるサービス改善</li>
       <li>課金画面の利用状況の分析によるサービス改善</li>
+      <li>チーム選択の画面の利用状況の分析によるサービス改善</li>
       <li>お問い合わせへの回答と、いただいたご意見の内容の把握</li>
       <li>利用規約違反・不正利用への対応</li>
     </ul>
@@ -81,7 +86,7 @@
     <p>
       EU/EEA 圏のユーザーに対する処理の法的根拠（GDPR 第 6 条）は次のとおりです:
       本アプリの機能提供およびサブスクリプション管理は<strong>契約の履行</strong>（第 6 条 1 項 (b)）、
-      クラッシュ・診断情報の収集と分析、不正利用への対応、購読状況の分析、通知の利用状況の分析、課金画面の利用状況の分析、およびお問い合わせへの対応は<strong>正当な利益</strong>（同項 (f)。サービスの品質・安全性の確保、サービス改善のための利用状況の把握、およびお問い合わせに回答するという利益）、
+      クラッシュ・診断情報の収集と分析、不正利用への対応、購読状況の分析、通知の利用状況の分析、課金画面の利用状況の分析、チーム選択の画面の利用状況の分析、およびお問い合わせへの対応は<strong>正当な利益</strong>（同項 (f)。サービスの品質・安全性の確保、サービス改善のための利用状況の把握、およびお問い合わせに回答するという利益）、
       プッシュ通知トークンの取得は<strong>同意</strong>（同項 (a)。OS の通知許可）に基づきます。Android 版で通知機能のために Google Firebase とやり取りする識別子（第 3 節）は、<strong>正当な利益</strong>（同項 (f)。通知機能を提供できる状態を保つという利益）に基づきます。
       本アプリは、プロファイリングを含む自動化された意思決定を行いません。
     </p>
@@ -91,7 +96,7 @@
     <div class="table-scroll">
     <table>
       <tr><th>サービス</th><th>用途</th><th>送信される情報</th></tr>
-      <tr><td>Supabase（データベース・認証）</td><td>匿名認証、設定・サブスクリプション状態の保存</td><td>匿名ユーザー ID、アプリ内設定、プッシュ通知トークン、サブスクリプション情報、通知の配信記録、アプリの起動日、課金画面の表示と操作の記録、お問い合わせフォームの送信内容。データの保存先は日本（東京リージョン）です。</td></tr>
+      <tr><td>Supabase（データベース・認証）</td><td>匿名認証、設定・サブスクリプション状態の保存</td><td>匿名ユーザー ID、アプリ内設定、プッシュ通知トークン、サブスクリプション情報、通知の配信記録、アプリの起動日、課金画面の表示と操作の記録、チーム選択の画面での操作の記録、お問い合わせフォームの送信内容。データの保存先は日本（東京リージョン）です。</td></tr>
       <tr><td>Apple（App Store / StoreKit）<br>※ iOS 版のみ</td><td>サブスクリプションの決済処理</td><td>購入操作に伴う決済情報（OS を通じて Apple が直接処理）</td></tr>
       <tr><td>Google（Google Play Billing）<br>※ Android 版のみ</td><td>サブスクリプションの決済処理</td><td>購入操作に伴う決済情報（OS を通じて Google が直接処理）</td></tr>
       <tr><td>RevenueCat</td><td>サブスクリプション状態の管理・購入イベントの処理</td><td>匿名ユーザー ID、購入・更新イベント情報、端末情報（機種・OS バージョン）、最終利用日時</td></tr>
@@ -131,7 +136,7 @@
     </p>
     <p>
       <strong>削除されるデータ</strong>: 匿名ユーザー ID、アプリ内設定（購読したチーム・大会・試合、リマインダー設定、言語・地域・タイムゾーン、カレンダー連携の購読用 URL）、
-      プッシュ通知トークン、通知の配信記録、サブスクリプション情報、アプリの起動日、課金画面の表示と操作の記録。<br>
+      プッシュ通知トークン、通知の配信記録、サブスクリプション情報、アプリの起動日、課金画面の表示と操作の記録、チーム選択の画面での操作の記録。<br>
       <strong>削除後も残るデータ</strong>: <strong>お問い合わせフォームの送信内容</strong>（本文、返信用メールアドレス、アプリのバージョン等）。
       アカウントの削除時に<strong>匿名ユーザー ID との紐付けを解除したうえで</strong>保存を継続します
       （不具合のご報告が、その不具合を理由とするアプリの削除によって失われないようにするためです）。
@@ -195,7 +200,7 @@
     <section lang="en">
 
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective date: July 11, 2026 / Last updated: November 29, 2026</p>
+    <p class="meta">Effective date: July 11, 2026 / Last updated: December 1, 2026</p>
 
     <p>
       The operator (the &ldquo;Operator&rdquo;) of the mobile application &ldquo;Football Reminder&rdquo; (available for
@@ -242,6 +247,10 @@
         <td>The date and time the Pro plan screen (paywall) was shown, the action that led to it (for example, adding a second team), what you did on that screen (tapped a purchase button, purchased, cancelled the purchase, restored a purchase, or closed it) and the plan you chose. Used to <strong>analyse how the paywall is used (aggregate metrics such as how many people see it from each action and how many of them go on to purchase)</strong> in order to improve the service.</td>
       </tr>
       <tr>
+        <td>Team selection screen interactions</td>
+        <td>The date and time the team selection screen (onboarding, shown on first launch or from a button in the App) was shown, how it was opened (automatically or from the button), what happened on it (whether the list of teams loaded, opening a league, choosing a team, confirming, or closing it), the result of the notification permission prompt that follows, and your OS and app version. Used to <strong>analyse how the team selection screen is used (aggregate metrics such as how many people see it and how many of them go on to follow a team) and to investigate issues</strong> in order to improve the service.</td>
+      </tr>
+      <tr>
         <td>Crash &amp; diagnostic data</td>
         <td>Crash logs, device model, OS version, app version, and your anonymous user ID. Used to investigate individual issues, and to <strong>analyse how crashes occur (aggregate metrics such as the incidence by device, OS and app version)</strong> in order to improve quality and stability.</td>
       </tr>
@@ -263,6 +272,7 @@
       <li>Analysing continued use in order to improve the service</li>
       <li>Analysing how notifications are used in order to improve the service</li>
       <li>Analysing how the paywall is used in order to improve the service</li>
+      <li>Analysing how the team selection screen is used in order to improve the service</li>
       <li>Responding to your enquiries and understanding the feedback you send</li>
       <li>Addressing violations of the Terms of Service or abuse</li>
     </ul>
@@ -270,7 +280,7 @@
     <p>
       For users in the EU/EEA, the legal bases for processing (Article 6 GDPR) are as follows: providing the App's
       features and managing subscriptions is based on the <strong>performance of a contract</strong> (Art. 6(1)(b));
-      collecting and analysing crash and diagnostic data, addressing abuse, analysing subscription trends, analysing how notifications are used, analysing how the paywall is used, and responding to your enquiries is based on our <strong>legitimate interests</strong>
+      collecting and analysing crash and diagnostic data, addressing abuse, analysing subscription trends, analysing how notifications are used, analysing how the paywall is used, analysing how the team selection screen is used, and responding to your enquiries is based on our <strong>legitimate interests</strong>
       (Art. 6(1)(f); namely, ensuring the quality and security of the service, understanding how it is used in order to improve it, and replying to the enquiries you send us); and collecting your push notification
       token is based on your <strong>consent</strong> (Art. 6(1)(a); the OS notification permission). The identifiers that
       the Android version exchanges with Google Firebase for the notification feature (Section 3) are based on our
@@ -283,7 +293,7 @@
     <div class="table-scroll">
     <table>
       <tr><th>Service</th><th>Purpose</th><th>Information sent</th></tr>
-      <tr><td>Supabase (database &amp; authentication)</td><td>Anonymous authentication; storage of settings and subscription status</td><td>Anonymous user ID, in-app settings, push notification token, subscription information, notification delivery records, app launch dates, paywall views and interactions, contact form submissions. Data is stored in Japan (Tokyo region).</td></tr>
+      <tr><td>Supabase (database &amp; authentication)</td><td>Anonymous authentication; storage of settings and subscription status</td><td>Anonymous user ID, in-app settings, push notification token, subscription information, notification delivery records, app launch dates, paywall views and interactions, team selection screen interactions, contact form submissions. Data is stored in Japan (Tokyo region).</td></tr>
       <tr><td>Apple (App Store / StoreKit)<br>iOS only</td><td>Subscription payment processing</td><td>Payment information for purchases (processed directly by Apple through the OS)</td></tr>
       <tr><td>Google (Google Play Billing)<br>Android only</td><td>Subscription payment processing</td><td>Payment information for purchases (processed directly by Google through the OS)</td></tr>
       <tr><td>RevenueCat</td><td>Subscription status management and purchase event processing</td><td>Anonymous user ID, purchase and renewal event information, device information (model and OS version), last seen date</td></tr>
@@ -325,7 +335,7 @@
     <p>
       <strong>Data that is deleted</strong>: your anonymous user ID, in-app settings (teams, competitions and matches you
       follow; reminder settings; language, region and time zone; the calendar subscription URL), push notification token, notification delivery records,
-      subscription information, app launch dates, and paywall views and interactions.<br>
+      subscription information, app launch dates, paywall views and interactions, and team selection screen interactions.<br>
       <strong>Data that is retained after deletion</strong>: <strong>contact form submissions</strong> (the message, the reply
       email address, the app version and so on). When you delete your account, these are <strong>unlinked from your anonymous
       user ID</strong> and retained (so that a bug report is not lost when the reporter deletes the App because of that very
